@@ -1,0 +1,128 @@
+= 1) index-landing.html — ЛЕНДИНГ =
+============================== -->
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Мягкая Харизма — гайд + трекер | by Mika</title>
+  <meta name="description" content="Гайд и трекер саморазвития: спокойная уверенность, самоценность, отношения. Забери бесплатный мини‑журнал и начни мягкие изменения уже сегодня." />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#FAF7F3;--paper:#FFFFFF;--ink:#2A2A2A;--muted:#6C6C6C;--accent:#D8C0FF;--accent-2:#F3DCE4;--radius:18px;}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,Helvetica,sans-serif;}
+    a{color:inherit;text-decoration:none}
+    .container{max-width:1080px;margin:0 auto;padding:20px}
+    .nav{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+    .brand{display:flex;align-items:center;gap:10px}
+    .logo{width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,var(--accent),var(--accent-2));box-shadow:0 8px 24px rgba(0,0,0,.08)}
+    .brand h1{font-family:"Cormorant Garamond",serif;font-weight:600;font-size:22px;margin:0}
+    .nav a.cta{padding:10px 16px;border-radius:999px;background:var(--ink);color:white;font-weight:600}
+    .hero{display:grid;grid-template-columns:1.2fr .8fr;gap:24px;align-items:center;padding:28px 0}
+    .card{background:var(--paper);border-radius:var(--radius);box-shadow:0 12px 40px rgba(0,0,0,.06);padding:28px}
+    .kicker{letter-spacing:.08em;color:var(--muted);font-size:13px;text-transform:uppercase}
+    .title{font-family:"Cormorant Garamond",serif;font-weight:600;font-size:44px;line-height:1.1;margin:10px 0 8px}
+    .subtitle{color:var(--muted);font-size:16px;line-height:1.7;margin:0 0 16px}
+    .badges{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0 18px}
+    .badge{padding:8px 12px;border-radius:999px;background:#F6F3EE;color:#4b4b4b;font-size:13px}
+    .cta-row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+    .btn{padding:14px 18px;border-radius:12px;border:1px solid #E9E3DB;background:var(--ink);color:#fff;font-weight:600}
+    .btn.secondary{background:#fff;color:var(--ink)}
+    .hero-visual{border-radius:var(--radius);min-height:360px;background:linear-gradient(135deg,rgba(216,192,255,.35),rgba(243,220,228,.55)),url('https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=1400&auto=format&fit=crop') center/cover;box-shadow:0 12px 40px rgba(0,0,0,.08)}
+    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:28px 0}
+    .feature{padding:18px;border-radius:14px;background:#fff;border:1px solid #EFE9E0}
+    .feature h3{margin:8px 0 6px;font-size:18px}
+    .feature p{margin:0;color:var(--muted);font-size:14px;line-height:1.6}
+    .section{padding:28px 0}
+    .section h2{font-family:"Cormorant Garamond",serif;font-size:32px;margin:0 0 8px}
+    .bullets{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .bullets li{list-style:none;padding:14px 16px;border:1px solid #EFE9E0;border-radius:12px;background:#fff;color:#444}
+    .testimonial{display:flex;gap:14px;align-items:flex-start;margin:8px 0}
+    .avatar{width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,var(--accent),var(--accent-2))}
+    .quote{padding:14px 16px;border-radius:12px;background:#fff;border:1px solid #EFE9E0;color:#444}
+    .faq details{border:1px solid #EFE9E0;border-radius:12px;background:#fff;padding:14px;margin:10px 0}
+    .footer{padding:24px 0;color:#666;font-size:13px;text-align:center}
+    @media (max-width:880px){.hero{grid-template-columns:1fr}.features{grid-template-columns:1fr}.bullets{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <header class="container nav">
+    <div class="brand">
+      <div class="logo" aria-hidden="true"></div>
+      <h1>her inner glow</h1>
+    </div>
+    <a class="cta" href="#buy">Забрать гайд</a>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="card">
+        <div class="kicker">мягкая уверенность • self‑love</div>
+        <h2 class="title">Гайд «Мягкая харизма» + трекер привычек</h2>
+        <p class="subtitle">Лёгкая система, с которой ты перестанешь терять себя рядом с другими и начнёшь светиться спокойно и по‑настоящему. 5 мини‑практик + ежедневные шаги на 30 дней.</p>
+        <div class="badges">
+          <span class="badge">PDF + Notion</span>
+          <span class="badge">Доступ сразу</span>
+          <span class="badge">Для начинающих</span>
+        </div>
+        <div class="cta-row" id="buy">
+          <!-- TODO: замени # на ссылку Gumroad товара -->
+          <a class="btn" href="#">📄 Забрать бесплатный мини‑гайд</a>
+          <a class="btn secondary" href="shop.html">🛍️ В магазин трекеров</a>
+        </div>
+      </div>
+      <div class="hero-visual" role="img" aria-label="aesthetic cover"></div>
+    </section>
+
+    <section class="section">
+      <h2>Что внутри</h2>
+      <div class="features">
+        <div class="feature"><h3>5 практик</h3><p>Короткие, тёплые упражнения на принятие, уверенность и спокойствие. Без «насилия над собой».</p></div>
+        <div class="feature"><h3>Трекер на 30 дней</h3><p>Мини‑шаги на каждый день. Можно распечатать PDF или вести в Notion.</p></div>
+        <div class="feature"><h3>Мягкий тон</h3><p>Тексты как разговор с подругой. Никакого давления — только поддержка и ясность.</p></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Для кого это</h2>
+      <ul class="bullets">
+        <li>Если рядом с другими ты будто «гаснешь» и теряешь уверенность.</li>
+        <li>Если устала сравнивать себя и хочешь вернуться к себе.</li>
+        <li>Если любишь эстетичные ежедневники и хочешь привычку заботиться о себе.</li>
+        <li>Если хочешь мягко прокачать харизму — без фальши и масок.</li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <h2>Отзывы</h2>
+      <div class="testimonial">
+        <div class="avatar" aria-hidden="true"></div>
+        <div class="quote">«Сохранённый рилс привёл меня сюда. Трекер оказался простым и тёплым. Через неделю заметила, что перестала оправдываться — это так облегчает» — Даша</div>
+      </div>
+      <div class="testimonial">
+        <div class="avatar" aria-hidden="true"></div>
+        <div class="quote">«Люблю, что всё без крика и гонки. Скачала PDF, распечатала и веду карандашом. Это работает» — Алина</div>
+      </div>
+    </section>
+
+    <section class="section faq">
+      <h2>Вопросы</h2>
+      <details><summary>Как приходит доступ?</summary><div>Сразу после покупки/запроса ты получаешь ссылку на скачивание PDF и доступ к версии Notion.</div></details>
+      <details><summary>Можно без Notion?</summary><div>Да, PDF полностью самодостаточен. Но в Notion удобно вести с телефона.</div></details>
+      <details><summary>Можно подарить подруге?</summary><div>Конечно! Просто пришли ей свою скачанную ссылку или купи второй раз на её почту.</div></details>
+    </section>
+
+    <section class="section" style="text-align:center">
+      <a class="btn" href="#">💌 Забрать мини‑гайд сейчас</a>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    © 2025 Mika · soft self‑development · <a href="shop.html">магазин</a>
+    <!-- Если используешь Gumroad Overlay, добавь ниже (раскомментируй и подставь ссылки Gumroad)
+    <script src="https://gumroad.com/js/gumroad.js"></script>
+    -->
+  </footer>
+</body>
+</html>
